@@ -1,0 +1,27 @@
+===== DLP SECURITY ALERT =====
+
+Alert Summary:-
+Rule Name      : {listOfRuleNames}
+Rule Set       : {listOfRuleSetNames}
+Severity       : {listOfThreatseverity}
+Action Taken   : {listOfActualAction}
+Event Type     : {responseEventType}
+Incident Time  : {detectedutc}
+
+-- Device Details --
+Laptop / Host  : {analyzerhostname}
+Destination    : {Destination}
+User Name      : {UserPrincipalName}
+
+-- File Details --
+Evidence Name  : {EvidenceNameSet}
+File Size (KB) : {TotalContentSize}
+Match Count    : {TotalMatches}
+Web URL        : {ActualURL}
+
+-- Classification --
+Classification : {ResultClassificationNameSet}
+# Of Rules     : {NumberOfRules}
+
+==============================
+Automated alert - Trellix ePO 
